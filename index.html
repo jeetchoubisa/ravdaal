@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ravdaal — Udaipur Heritage Walks &amp; Local Experiences with Jeet</title>
+<link rel="icon" type="image/svg+xml" href="logo/favicon.svg">
+<link rel="apple-touch-icon" href="logo/favicon.png">
+<link rel="canonical" href="https://ravdaal.com/">
+<meta name="theme-color" content="#0E5653">
+<meta name="description" content="Ravdaal — private heritage walks, market mornings, village and art tours in Udaipur, Rajasthan with Jitendra (Jeet) Choubisa, a local expert. Book on WhatsApp.">
+<meta property="og:title" content="Ravdaal — Wander Udaipur like a local, with Jeet">
+<meta property="og:url" content="https://ravdaal.com/">
+<meta property="og:image" content="https://ravdaal.com/logo/ravdaal-logo-stacked.png">
+<meta property="og:description" content="Local Roots • Global Experience. Heritage walks, market mornings, village and art tours in Udaipur, Rajasthan.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<!-- Images are in the assets folder next to this file -->
+<style>
+  :root{
+    --navy:#0E5653;
+    --navy-deep:#0A3634;
+    --ivory:#FBF6EC;
+    --ivory-2:#F5EBD9;
+    --gold:#F0A21B;
+    --gold-soft:#F6C568;
+    --rust:#B5532B;
+    --lake:#3E9C96;
+    --ink:#1B1B18;
+    --line: rgba(14,86,83,0.18);
+    --max: 1240px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--ivory);
+    color:var(--ink);
+    font-family:'DM Sans',system-ui,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Lora',Georgia,serif;
+    font-weight:450;
+    letter-spacing:-0.01em;
+    color:var(--navy);
+    margin:0;
+  }
+  .eyebrow{
+    font-family:'DM Sans',system-ui,sans-serif;
+    font-weight:600;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    font-size:.72rem;
+    color:var(--rust);
+  }
+  .script{
+    font-family:'Lora',Georgia,serif;
+    font-style:italic;
+    font-weight:400;
+    color:var(--gold);
+  }
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px;}
+  section{padding:96px 0;}
+  @media(max-width:720px){ section{padding:64px 0;} }
+
+  /* route-line divider — signature motif */
+  .route{
+    width:100%;
+    height:34px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    opacity:.8;
+  }
+  .route svg{width:220px;height:20px;}
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,245,234,0.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-row{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:var(--max);margin:0 auto;}
+  .logo{display:flex;align-items:center;gap:10px;}
+  .logo img{height:56px;width:auto;display:block;}
+  @media(max-width:520px){.logo img{height:44px;}}
+  .foot-logo{height:64px;width:auto;display:block;}
+  .logo-text{font-family:'Lora',Georgia,serif;font-size:1.05rem;letter-spacing:.02em;color:var(--navy);line-height:1.1;}
+  .logo-text small{display:block;font-family:'DM Sans',system-ui,sans-serif;font-size:.6rem;letter-spacing:.22em;color:var(--rust);font-weight:600;margin-top:2px;}
+  nav.links{display:flex;gap:28px;font-size:.86rem;font-weight:500;color:var(--navy);}
+  nav.links a{opacity:.8;transition:opacity .2s;padding:4px 2px;border-bottom:1px solid transparent;}
+  nav.links a:hover,nav.links a:focus-visible{opacity:1;border-bottom-color:var(--gold);outline:none;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:13px 26px;
+    border-radius:2px;
+    font-weight:600;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;
+    border:1px solid transparent;
+    cursor:pointer;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+  }
+  .btn:hover{transform:translateY(-1px);}
+  .btn-primary{background:var(--rust);color:var(--ivory);box-shadow:0 6px 18px rgba(181,83,43,.25);}
+  .btn-primary:hover{background:#9A4321;}
+  .btn-outline{border-color:var(--navy);color:var(--navy);}
+  .btn-outline:hover{background:var(--navy);color:var(--ivory);}
+  .btn-gold{background:var(--gold);color:#2B1A00;}
+  .btn-gold:hover{background:var(--gold-soft);}
+  .header-cta{display:flex;gap:12px;align-items:center;}
+  .burger{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+  .burger span{display:block;width:22px;height:2px;background:var(--navy);margin:5px 0;}
+  @media(max-width:960px){
+    nav.links{display:none;}
+    .header-cta .btn-outline{display:none;}
+    .burger{display:block;}
+  }
+
+  /* Hero */
+  .hero{
+    position:relative;
+    min-height:92vh;
+    display:flex;
+    align-items:flex-end;
+    background:
+      linear-gradient(90deg, rgba(6,40,38,0.88) 0%, rgba(6,40,38,0.72) 34%, rgba(6,40,38,0.25) 62%, rgba(6,40,38,0) 82%),
+      linear-gradient(180deg, rgba(6,40,38,0.30) 0%, rgba(6,40,38,0.20) 40%, rgba(6,40,38,0.85) 100%),
+      url('assets/city-palace-udaipur-hero-w1800.jpg') 65% 40%/cover no-repeat;
+    background-color:var(--navy-deep);
+    color:var(--ivory);
+  }
+  .hero-inner{padding:64px 24px 72px;max-width:var(--max);margin:0 auto;width:100%;}
+  .hero .eyebrow{color:var(--gold-soft);}
+  .hero h1{
+    font-size:clamp(2.6rem,6.4vw,4.6rem);
+    color:var(--ivory);
+    line-height:.98;
+    margin-top:0;
+  }
+  .hero .sub{font-size:clamp(1rem,1.6vw,1.25rem);color:var(--ivory-2);margin-top:18px;max-width:560px;font-weight:400;}
+  .hero .sign{margin-top:30px;font-size:clamp(1.1rem,2vw,1.5rem);}
+  .hero .tagline{margin-top:6px;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft);opacity:.9;}
+  .hero-ctas{display:flex;gap:14px;margin-top:38px;flex-wrap:wrap;}
+  .hero h1,.hero .sub,.hero .sign,.hero .tagline,.hero .eyebrow{text-shadow:0 2px 14px rgba(6,40,38,.55);}
+  @media(max-width:720px){
+    .hero{background:
+      linear-gradient(180deg, rgba(6,40,38,0.55) 0%, rgba(6,40,38,0.70) 45%, rgba(6,40,38,0.92) 100%),
+      url('assets/city-palace-udaipur-hero-w1800.jpg') 70% center/cover no-repeat;background-color:var(--navy-deep);}
+  }
+
+  /* Meet Jeet */
+  .meet{display:grid;grid-template-columns:0.85fr 1.15fr;gap:64px;align-items:center;}
+  @media(max-width:860px){.meet{grid-template-columns:1fr;gap:36px;}}
+  .meet-photo{
+    position:relative;border-radius:2px;overflow:hidden;
+    aspect-ratio:4/5;
+    background:var(--ivory-2) url('assets/jeet-portrait.jpg') center/cover;
+  }
+  .meet-photo::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px var(--line);}
+  .meet-badge{position:absolute;bottom:16px;left:16px;background:var(--ivory);padding:10px 16px;font-size:.75rem;letter-spacing:.05em;color:var(--navy);font-weight:600;}
+  .meet h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin-top:10px;}
+  .meet p{margin-top:18px;color:#33342f;max-width:52ch;}
+  .stat-row{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+  .stat b{display:block;font-family:'Lora',Georgia,serif;font-size:1.7rem;color:var(--navy);}
+  .stat span{font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);}
+
+  /* section heads */
+  .head{max-width:640px;margin-bottom:48px;}
+  .head.center{margin-left:auto;margin-right:auto;text-align:center;}
+  .head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-top:10px;}
+  .head p{margin-top:14px;color:#4a4b44;}
+
+  /* services grid */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);}
+  .card{background:var(--ivory);padding:32px 26px;transition:background .2s;}
+  .card:hover{background:var(--ivory-2);}
+  .card .num{font-family:'Lora',Georgia,serif;font-style:italic;color:var(--rust);font-size:1rem;}
+  .card h3{font-size:1.15rem;margin-top:14px;font-weight:500;}
+  .card p{margin-top:10px;font-size:.9rem;color:#55564d;}
+
+  /* dark band (Udaipur through Jeet's eyes) */
+  .band-dark{background:var(--navy-deep);color:var(--ivory-2);}
+  .band-dark .eyebrow{color:var(--gold-soft);}
+  .band-dark h2{color:var(--ivory);}
+  .band-dark p{color:#CFE3DF;}
+  .tag-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;}
+  .tag{border:1px solid rgba(221,190,120,.4);color:var(--gold-soft);font-size:.76rem;padding:7px 14px;letter-spacing:.03em;}
+  .photo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:48px;}
+  .photo-grid img{width:100%;height:220px;object-fit:cover;border-radius:1px;}
+  .photo-grid .tall{grid-row:span 2;height:452px;}
+  @media(max-width:860px){.photo-grid{grid-template-columns:repeat(2,1fr);} .photo-grid .tall{height:220px;grid-row:auto;}}
+
+  /* alternating experience rows */
+  .exp-row{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-bottom:88px;}
+  .exp-row:last-child{margin-bottom:0;}
+  .exp-row.rev{direction:rtl;}
+  .exp-row.rev > *{direction:ltr;}
+  @media(max-width:860px){.exp-row,.exp-row.rev{grid-template-columns:1fr;direction:ltr;gap:28px;margin-bottom:56px;}}
+  .exp-row img{width:100%;height:380px;object-fit:cover;}
+  .exp-row h3{font-size:clamp(1.5rem,2.6vw,2rem);margin-top:8px;}
+  .exp-row p{margin-top:14px;color:#4a4b44;max-width:46ch;}
+  .exp-row .btn{margin-top:22px;}
+
+  /* why us */
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:8px;}
+  @media(max-width:860px){.why-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:520px){.why-grid{grid-template-columns:1fr;}}
+  .why-item .eyebrow{display:block;margin-bottom:10px;}
+  .why-item h4{font-family:'Lora',Georgia,serif;font-weight:500;font-size:1.1rem;color:var(--navy);}
+  .why-item p{font-size:.87rem;color:#55564d;margin-top:8px;}
+
+  /* testimonials */
+  .testi-track{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+  @media(max-width:860px){.testi-track{grid-template-columns:1fr;}}
+  .testi{background:var(--ivory);padding:32px 28px;}
+  .stars{color:var(--gold);letter-spacing:2px;font-size:.9rem;}
+  .testi p{margin-top:14px;font-style:italic;font-family:'Lora',Georgia,serif;color:#3a3b34;font-size:1.02rem;}
+  .testi .who{margin-top:16px;font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--rust);font-weight:600;}
+  .placeholder-flag{display:inline-block;margin-top:10px;font-size:.68rem;color:#9a9a90;border:1px dashed #cfcfc0;padding:3px 8px;letter-spacing:.04em;}
+
+  /* gallery */
+  .gal-cats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;}
+  .gal-cats span{font-size:.76rem;text-transform:uppercase;letter-spacing:.06em;padding:7px 14px;border:1px solid var(--line);color:var(--navy);}
+  .gal-masonry{columns:4 220px;column-gap:12px;}
+  .gal-masonry img{width:100%;margin-bottom:12px;break-inside:avoid;}
+  @media(max-width:600px){.gal-masonry{columns:2 160px;}}
+
+  /* social */
+  .social-row{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;}
+  .social-chip{display:flex;align-items:center;gap:10px;border:1px solid var(--line);padding:12px 20px;font-size:.85rem;font-weight:500;}
+  .social-chip svg{width:18px;height:18px;}
+
+  /* contact */
+  .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;}
+  @media(max-width:900px){.contact-wrap{grid-template-columns:1fr;}}
+  .field{margin-bottom:18px;}
+  .field label{display:block;font-size:.76rem;text-transform:uppercase;letter-spacing:.06em;color:var(--rust);font-weight:600;margin-bottom:7px;}
+  .field input,.field select,.field textarea{
+    width:100%;padding:12px 14px;border:1px solid #D8D0BC;background:#fff;font-family:'DM Sans',system-ui,sans-serif;font-size:.92rem;color:var(--ink);
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold);}
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media(max-width:520px){.field-row{grid-template-columns:1fr;}}
+  .contact-side{background:var(--navy-deep);color:var(--ivory-2);padding:44px 36px;}
+  .contact-side h3{color:var(--ivory);font-size:1.4rem;}
+  .contact-line{display:flex;gap:12px;align-items:flex-start;margin-top:22px;font-size:.92rem;}
+  .contact-line svg{width:18px;height:18px;flex:none;margin-top:2px;color:var(--gold-soft);}
+  .contact-side .btn{margin-top:30px;width:100%;justify-content:center;}
+
+  /* footer */
+  footer{background:var(--navy-deep);color:#C4DAD6;padding:72px 0 28px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;}
+  @media(max-width:800px){.foot-grid{grid-template-columns:1fr 1fr;} }
+  @media(max-width:520px){.foot-grid{grid-template-columns:1fr;}}
+  footer h5{color:var(--gold-soft);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px;font-weight:600;}
+  footer a{display:block;font-size:.87rem;color:#C4DAD6;padding:5px 0;opacity:.9;}
+  footer a:hover{color:var(--ivory);}
+  .foot-brand .logo-text{color:var(--ivory);}
+  .foot-brand p{color:#9DBDB8;font-size:.85rem;margin-top:14px;max-width:34ch;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:56px;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.78rem;color:#86AAA5;}
+  .foot-legal{display:flex;gap:18px;flex-wrap:wrap;}
+  .foot-legal a{padding:0;color:#86AAA5;font-size:.78rem;}
+
+  /* sticky mobile cta */
+  .sticky-cta{
+    position:fixed;bottom:0;left:0;right:0;z-index:60;
+    display:none;
+    background:var(--ivory);border-top:1px solid var(--line);
+    padding:10px 14px;gap:10px;
+  }
+  .sticky-cta .btn{flex:1;justify-content:center;padding:14px;}
+  @media(max-width:720px){.sticky-cta{display:flex;} body{padding-bottom:74px;}}
+
+  .fade-in{opacity:0;transform:translateY(18px);transition:opacity .7s ease, transform .7s ease;}
+  .fade-in.in{opacity:1;transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){.fade-in{opacity:1;transform:none;transition:none;}}
+
+  .config-note{font-size:.68rem;color:#9a9a90;}
+  #experiences .card{display:flex;flex-direction:column;}
+  #experiences .cards{background:transparent;border:0;gap:1px;}
+  #experiences .card{box-shadow:0 0 0 1px var(--line);}
+  #experiences .card-wide{grid-column:1/-1;background:var(--ivory);}
+  #experiences .card-wide > p{flex:0;}
+  .card-cta{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;
+    margin-top:18px;padding:9px 14px;background:var(--rust);color:var(--ivory);font-size:.8rem;font-weight:600;
+    letter-spacing:0;white-space:nowrap;opacity:0;transform:translateY(6px);
+    transition:opacity .2s ease, transform .2s ease, background .2s ease;}
+  .card-cta:hover{background:#9A4321;}
+  #experiences .card:hover .card-cta,#experiences .card:focus-within .card-cta{opacity:1;transform:none;}
+  .card-cta:focus-visible{opacity:1;transform:none;outline:2px solid var(--gold);outline-offset:2px;}
+  @media (hover:none){.card-cta{opacity:1;transform:none;}}
+  #experiences .card > p{flex:1;}
+
+  /* heritage walk */
+  .walk-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:8px;}
+  @media(max-width:860px){.walk-grid{grid-template-columns:1fr;}}
+  .walk-card{background:var(--ivory);border:1px solid var(--line);padding:30px 28px;}
+  .walk-card h3{font-size:1.35rem;margin-top:8px;}
+  .walk-card p{margin-top:10px;color:#4a4b44;font-size:.95rem;}
+  .walk-card ul{margin:12px 0 0;padding-left:18px;color:#4a4b44;font-size:.93rem;}
+  .walk-card li{margin:4px 0;}
+  .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px;}
+  @media(max-width:860px){.price-grid{grid-template-columns:1fr;}}
+  .price{background:var(--ivory);padding:30px 26px;}
+  .price .amt{font-family:'Lora',Georgia,serif;font-size:2.1rem;color:var(--navy);margin-top:10px;white-space:nowrap;}
+  .price .amt small{font-family:'DM Sans',system-ui,sans-serif;font-size:.8rem;color:#6a6b62;margin-left:6px;}
+  .price p{margin-top:8px;font-size:.9rem;color:#55564d;}
+  .policy{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:20px;font-size:.92rem;color:#4a4b44;}
+  @media(max-width:860px){.policy{grid-template-columns:1fr;}}
+  .policy h4{font-family:'Lora',Georgia,serif;font-weight:500;font-size:1.1rem;color:var(--navy);margin:0 0 8px;}
+  .policy ul{margin:0;padding-left:18px;}
+  .soon{display:inline-block;font-size:.7rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--gold);color:#2B1A00;padding:3px 9px;margin-left:8px;vertical-align:middle;}
+</style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header>
+  <div class="nav-row">
+    <a href="#home" class="logo" aria-label="Ravdaal — home"><img src="logo/ravdaal-logo.svg" alt="Ravdaal — Udaipur with Jeet" width="176" height="56"></a>
+    <nav class="links" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#heritage-walk">Heritage Walk</a>
+      <a href="#experiences">Tours</a>
+      <a href="#about">About Jeet</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a href="#contact" class="btn btn-outline">Plan My Trip</a>
+      <a href="https://wa.me/919166134447" class="btn btn-primary" target="_blank" rel="noopener">WhatsApp Jeet</a>
+    </div>
+    <button class="burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home" style="padding:0;">
+  <div class="hero-inner">
+    <h1>Wander Udaipur<br>like a local.</h1>
+    <p class="sub">Private heritage walks through Udaipur with a local expert — the lakes, the Aravallis, the old city, its markets, rituals and daily life, told by someone who grew up inside them.</p>
+    <p class="sign script">Udaipur Through Jeet's Eyes</p>
+    <p class="tagline">Local Roots · Global Experience</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn btn-gold">Plan My Trip</a>
+      <a href="#heritage-walk" class="btn" style="border:1px solid rgba(250,245,234,.5); color:#FAF5EA;">See the Heritage Walk</a>
+    </div>
+  </div>
+</section>
+
+<div class="route" aria-hidden="true">
+  <svg viewBox="0 0 220 20"><path d="M4 14 C 50 2, 90 22, 130 8 S 200 4, 206 12" stroke="#B5532B" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0 7" fill="none"/><circle cx="212" cy="11" r="4.5" fill="#F0A21B"/></svg>
+</div>
+
+<!-- ===================== WHY RAVDAAL ===================== -->
+<section id="why-ravdaal" style="padding-top:56px;padding-bottom:64px;">
+  <div class="wrap">
+    <div class="head center fade-in" style="max-width:720px;margin-bottom:0;">
+      <img src="logo/ravdaal-emblem.svg" alt="" width="72" height="74" style="margin:0 auto 14px;">
+      <p class="eyebrow">Why Ravdaal?</p>
+      <h2>Get happily lost in Udaipur.</h2>
+      <p>In Mewar, when a child wanders off through the lanes and nobody at home knows where they have gone, the family calls them a <i>ravdaal</i>. That is the spirit of every walk — curious, unhurried and open to wherever the lanes lead: markets, ghats, temples and hidden corners.</p>
+      <p><b>The only difference? With Jeet, you always find your way back.</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MEET JEET ===================== -->
+<section id="about">
+  <div class="wrap meet fade-in">
+    <div class="meet-photo">
+      <span class="meet-badge">Jitendra Kumar Choubisa</span>
+    </div>
+    <div>
+      <p class="eyebrow">Meet Jeet</p>
+      <h2>Local roots. Global experience.</h2>
+      <p>Jeet was born and raised in Mewar, and Udaipur has always been home. He grew up among its lakes, lanes, ghats and markets — the same places he now shares with travellers.</p>
+      <p>For more than 13 years he has worked in hospitality and travel: in luxury hospitality in Udaipur, with the Travel Corporation of India (SITA), and in London, where he worked in admissions at the Tower of London for Historic Royal Palaces, welcoming visitors from all over the world.</p>
+      <p>He holds a degree in hospitality and an MSc in International Tourism Planning and Management from the University of Bedfordshire.</p>
+      <p>Today he brings that experience home. Every walk with Jeet is personal and unhurried — Udaipur as a local knows it, shared with the care of someone who has welcomed the world.</p>
+      <div class="stat-row">
+        <div class="stat"><b>13+</b><span>Years Experience</span></div>
+        <div class="stat"><b>MSc</b><span>International Tourism</span></div>
+        <div class="stat"><b>Local</b><span>Udaipur Expert</span></div>
+      </div>
+      <a href="#contact" class="btn btn-outline" style="margin-top:32px;">Meet Jeet</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HERITAGE WALK ===================== -->
+<section id="heritage-walk">
+  <div class="wrap">
+    <div class="head fade-in">
+      <p class="eyebrow">The Heritage Walk</p>
+      <h2>Two to three hours through the old city of Udaipur.</h2>
+      <p>How the city was built, its lakes and the Aravalli hills around it, the buildings, the culture and rituals, and the daily life of the old city. There is no fixed route — Jeet chooses the stops along the way, so every walk is shaped around you.</p>
+    </div>
+    <div class="walk-grid fade-in">
+      <div class="walk-card">
+        <p class="eyebrow">Morning walk</p>
+        <h3>The old city waking up</h3>
+        <p>Early morning is when the markets open. Walk through them as the day begins:</p>
+        <ul>
+          <li>Jewellers' market</li><li>Spice market</li><li>Utensil market</li><li>Clothing market</li><li>Shoe market</li>
+        </ul>
+      </div>
+      <div class="walk-card">
+        <p class="eyebrow">Evening walk</p>
+        <h3>Lakes, light and the end of the day</h3>
+        <p>The same heritage walk later in the day — the city, the lakes and the Aravallis as the evening comes in. Also available as a sunset walk.</p>
+        <p><b>Where we start</b> depends on your hotel:</p>
+        <ul>
+          <li>Near the lake and old city — from <b>Gangaur Ghat</b></li>
+          <li>On the outskirts — from <b>Surajpol</b>, <b>Delhi Gate</b> or <b>Sheetla Mata</b></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="price-grid fade-in">
+      <div class="price">
+        <p class="eyebrow">Half day · 2–3 hours</p>
+        <div class="amt">₹2,500</div>
+        <p>The heritage walk, morning or evening. Tea and breakfast included.</p>
+      </div>
+      <div class="price">
+        <p class="eyebrow">Full day · with City Palace</p>
+        <div class="amt">₹3,500<small>for a couple</small></div>
+        <p>The heritage walk plus a visit to the City Palace. City Palace tickets are paid directly at the palace.</p>
+      </div>
+      <div class="price">
+        <p class="eyebrow">Groups &amp; FITs</p>
+        <div class="amt" style="font-size:1.6rem;">On request</div>
+        <p>All walks are private. Prices for groups depend on group size — message Jeet with your numbers.</p>
+      </div>
+    </div>
+
+    <div class="policy fade-in">
+      <div>
+        <h4>How to book</h4>
+        <ul>
+          <li>WhatsApp is the easiest way — <a href="https://wa.me/919166134447" target="_blank" rel="noopener" style="text-decoration:underline;">+91 91661 34447</a></li>
+          <li>Or email <a href="mailto:travel.jeetudaipur@gmail.com" style="text-decoration:underline;">travel.jeetudaipur@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cancellation</h4>
+        <ul>
+          <li>48 hours or more before the walk: full refund</li>
+          <li>24 hours before the walk: 50% refund</li>
+        </ul>
+      </div>
+    </div>
+    <div style="margin-top:32px;" class="fade-in"><a href="#contact" class="btn btn-primary">Book the Heritage Walk</a></div>
+  </div>
+</section>
+
+<!-- ===================== WHAT WE OFFER ===================== -->
+<section id="experiences" style="background:var(--ivory-2);">
+  <div class="wrap">
+    <div class="head center fade-in">
+      <p class="eyebrow">What We Offer</p>
+      <h2>Walks and tours in Udaipur.</h2>
+      <p>Every walk is private and planned with you — for couples, families, FITs and groups.</p>
+    </div>
+    <div class="cards fade-in">
+      <div class="card"><span class="num">01</span><h3>Heritage Walk</h3><p>Two to three hours through the old city — how Udaipur was built, its lakes, lanes and buildings, and the stories behind them.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Heritage%20Walk." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
+      <div class="card"><span class="num">02</span><h3>Market Walks</h3><p>Jewellers, spice sellers, utensil makers, cloth and shoe shops — the old bazaars as the city goes about its day.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Market%20Walks." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
+      <div class="card"><span class="num">03</span><h3>Sunset &amp; Evening Walk</h3><p>Golden light on the lakes and the old city slowing down as evening falls.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Sunset%20%26%20Evening%20Walk." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
+      <div class="card"><span class="num">04</span><h3>Village Tour</h3><p>Step beyond the city into rural Mewar — village homes, farms and daily life far from the tourist trail.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Village%20Tour." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
+      <div class="card"><span class="num">05</span><h3>Art Tour</h3><p>The art and craft traditions of Mewar, and the people who keep them alive.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Art%20Tour." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
+      <div class="card"><span class="num">06</span><h3>Spiritual Tour</h3><p>Temples, ghats and the rituals and prayers at the heart of daily life in Udaipur.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Spiritual%20Tour." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
+      <div class="card"><span class="num">07</span><h3>Food Demo — Authentic Indian Food</h3><p>Cook and taste real Rajasthani dishes, with the stories and spices behind every recipe.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Food%20Demo." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
+      <div class="card"><span class="num">08</span><h3>Hiking &amp; Camping</h3><p>Trails through the Aravalli hills, open skies and nights under the stars beyond the city.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Hiking%20%26%20Camping." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
+      <div class="card"><span class="num">09</span><h3>Countryside Bike Tours</h3><p>Ride out past lakes, fields and villages to the Udaipur most visitors never see.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Countryside%20Bike%20Tours." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
+      <div class="card"><span class="num">10</span><h3>Weddings &amp; Events</h3><p>From guest stays to local touches — celebrations in Udaipur, coordinated with care.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Weddings%20%26%20Events." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
+      <div class="card"><span class="num">11</span><h3>Hotel Booking</h3><p>Handpicked stays to suit your trip, your style and your budget.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Hotel%20Booking." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
+      <div class="card"><span class="num">12</span><h3>Excursions <span class="soon">Coming soon</span></h3><p>Day trips to the great forts of Kumbhalgarh and Chittorgarh.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Kumbhalgarh%20and%20Chittorgarh%20excursions." target="_blank" rel="noopener">WhatsApp me to know more →</a></div>
+      <div class="card card-wide"><span class="num">13</span><h3>Something Else in Mind?</h3><p>Tell Jeet what you would love to see, and he will shape a tour around it.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%20have%20an%20idea%20for%20a%20tour%20in%20Udaipur%3A" target="_blank" rel="noopener">WhatsApp me your idea →</a></div>
+    </div>
+    <div class="fade-in" style="text-align:center;margin-top:40px;">
+      <p style="color:#4a4b44;margin:0 0 16px;">Prices depend on the tour, the date and the size of your group.</p>
+      <a href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20a%20tour%20in%20Udaipur." target="_blank" rel="noopener" class="btn btn-primary">WhatsApp me to know the price</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== UDAIPUR THROUGH JEET'S EYES ===================== -->
+<section class="band-dark" id="india">
+  <div class="wrap">
+    <div class="head fade-in">
+      <p class="eyebrow">Signature</p>
+      <h2>Udaipur Through Jeet's Eyes</h2>
+      <p>More than sightseeing — this is the city as Jeet has known it his whole life: heritage, art, food, water and the quiet corners tourists usually miss.</p>
+      <div class="tag-row">
+        <span class="tag">Heritage</span><span class="tag">History</span><span class="tag">Art &amp; Culture</span>
+        <span class="tag">Archaeology</span><span class="tag">Food</span><span class="tag">Nature</span>
+        <span class="tag">Lakes</span><span class="tag">Local Life</span><span class="tag">Stories &amp; Chronicles</span>
+      </div>
+    </div>
+    <div class="photo-grid fade-in">
+      <img class="tall" src="assets/jeet-2689.jpg" alt="A carved, turquoise haveli door in the old city">
+      <img src="assets/jeet-5585.jpg" alt="The chilli and spice market">
+      <img src="assets/jeet-5514.jpg" alt="Women preparing marigold offerings">
+      <img src="assets/jeet-2626.jpg" alt="Morning at the vegetable market">
+      <img src="assets/jeet-1745.jpg" alt="Guests watching a local potter at work">
+      <img src="assets/jeet-9060.jpg" alt="Making leaf plates by hand">
+      <img src="assets/jeet-2631.jpg" alt="Traders sorting produce in the lanes">
+    </div>
+  </div>
+</section>
+
+<div class="route" style="background:var(--navy-deep);" aria-hidden="true">
+  <svg viewBox="0 0 220 20"><path d="M4 14 C 50 2, 90 22, 130 8 S 200 4, 206 12" stroke="#B5532B" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0 7" fill="none"/><circle cx="212" cy="11" r="4.5" fill="#F0A21B"/></svg>
+</div>
+
+<!-- ===================== TOURS / STAYS / EVENTS / EXPEDITIONS / CULTURE ===================== -->
+<section id="tours">
+  <div class="wrap">
+
+    <div class="exp-row rev fade-in" id="stays">
+      <img src="assets/photo-1582719478250-c89cae4dc85b-w1000.jpg" alt="Hotel stay recommendation">
+      <div>
+        <p class="eyebrow">Hotels &amp; Stays</p>
+        <h3>Stays, handpicked for your journey.</h3>
+        <p>Hotels, resorts and villa stays recommended and coordinated by enquiry — matched to comfort, location and the shape of your trip, not a generic booking list.</p>
+        <a href="#contact" class="btn btn-outline">Find My Stay</a>
+      </div>
+    </div>
+
+    <div class="exp-row fade-in" id="events">
+      <img src="assets/photo-1519741497674-611481863552-w1000.jpg" alt="Rajasthan destination wedding">
+      <div>
+        <p class="eyebrow">Weddings &amp; Events</p>
+        <h3>Destination celebrations, coordinated end to end.</h3>
+        <p>Guest accommodation, hotel and resort options, local travel coordination and cultural touches — for weddings and private celebrations across Rajasthan.</p>
+        <a href="#contact" class="btn btn-outline">Plan My Event</a>
+      </div>
+    </div>
+
+    <div class="exp-row rev fade-in">
+      <img src="assets/photo-1533240332313-0db49b459ad6-w1000.jpg" alt="Rajasthan landscape">
+      <div>
+        <p class="eyebrow">Excursions · Coming soon</p>
+        <h3>Day trips to Kumbhalgarh and Chittorgarh — coming soon.</h3>
+        <p>Private day excursions to Kumbhalgarh Fort and Chittorgarh Fort are being planned. Message Jeet if you would like to be among the first to go.</p>
+        <a href="#contact" class="btn btn-outline">Ask About Excursions</a>
+      </div>
+    </div>
+
+    <div class="exp-row fade-in">
+      <img src="assets/photo-local-life-culture-w1000.jpg" alt="Local life and culture">
+      <div>
+        <p class="eyebrow">Culture &amp; Local Life</p>
+        <h3>Not a tourist checklist. Real connections.</h3>
+        <p>Food demonstrations, village visits, local customs, art, history and the stories of Mewar — told by someone who grew up inside them.</p>
+        <a href="#contact" class="btn btn-outline">Explore Local Life</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== WHY TRAVEL BY JEET WORLD ===================== -->
+<section>
+  <div class="wrap">
+    <div class="head center fade-in">
+      <p class="eyebrow">Why Ravdaal</p>
+      <h2>Planning that comes from having lived both sides of the trip.</h2>
+    </div>
+    <div class="why-grid fade-in">
+      <div class="why-item"><span class="eyebrow">Local Knowledge</span><h4>Rooted in Udaipur</h4><p>Routes and recommendations built on years of actually living here.</p></div>
+      <div class="why-item"><span class="eyebrow">Global Experience</span><h4>From Udaipur to the Tower of London</h4><p>13+ years welcoming travellers from around the world, and an MSc in international tourism.</p></div>
+      <div class="why-item"><span class="eyebrow">Personal Service</span><h4>One Point of Contact</h4><p>You plan with Jeet directly — not a call centre.</p></div>
+      <div class="why-item"><span class="eyebrow">Custom Planning</span><h4>Built Around You</h4><p>Itineraries shaped by your interests, pace and budget.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section style="background:var(--ivory-2);">
+  <div class="wrap">
+    <div class="head center fade-in">
+      <p class="eyebrow">Customer Reviews</p>
+      <h2>What travellers say.</h2>
+    </div>
+    <p class="fade-in" style="text-align:center;color:#4a4b44;max-width:56ch;margin:0 auto;">Guest reviews are on their way to TripAdvisor and Google. Walked with Jeet? He would love to hear from you.</p>
+    <div style="text-align:center;margin-top:32px;" class="fade-in">
+      <a href="#contact" class="btn btn-outline">Share Your Experience</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section>
+  <div class="wrap">
+    <div class="head fade-in">
+      <p class="eyebrow">Gallery</p>
+      <h2>Moments from the walks.</h2>
+    </div>
+    <div class="gal-cats fade-in">
+      <span>Udaipur</span><span>Rajasthan</span><span>Markets</span><span>Food</span><span>Nature</span><span>Lakes</span><span>Events</span>
+    </div>
+    <div class="gal-masonry fade-in">
+      <img src="assets/jeet-2626.jpg" alt="Morning at the vegetable market in the old city" loading="lazy">
+      <img src="assets/jeet-0378.jpg" alt="Guests ready for a countryside bike tour" loading="lazy">
+      <img src="assets/jeet-5585.jpg" alt="The chilli and spice market" loading="lazy">
+      <img src="assets/jeet-1745.jpg" alt="Guests watching a local potter at work" loading="lazy">
+      <img src="assets/jeet-2689.jpg" alt="A carved, turquoise haveli door in the old city" loading="lazy">
+      <img src="assets/jeet-1404.jpg" alt="Village tour: in the fields with a local farmer" loading="lazy">
+      <img src="assets/jeet-5514.jpg" alt="Women preparing marigold offerings" loading="lazy">
+      <img src="assets/jeet-2519.jpg" alt="Jeet with a cycling group outside Udaipur" loading="lazy">
+      <img src="assets/jeet-9060.jpg" alt="Making leaf plates by hand" loading="lazy">
+      <img src="assets/jeet-2631.jpg" alt="Traders sorting produce in the lanes" loading="lazy">
+      <img src="assets/jeet-2514.jpg" alt="Jeet with guests in the fields beyond the city" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CHRONICLES ===================== -->
+<section style="background:var(--ivory-2);" id="chronicles">
+  <div class="wrap">
+    <div class="head fade-in">
+      <p class="eyebrow">Chronicles</p>
+      <h2>Stories from the heart of Mewar — and beyond.</h2>
+    </div>
+    <div class="cards fade-in">
+      <div class="card"><span class="num">Story</span><h3>The Lakes That Built Udaipur</h3><p>A short history of the city's water and why it still shapes daily life.</p></div>
+      <div class="card"><span class="num">Story</span><h3>The Markets Before the City Wakes</h3><p>Jewellers, spices and utensils — the old city at opening time.</p></div>
+      <div class="card"><span class="num">Story</span><h3>A Morning at Gangaur Ghat</h3><p>Early light, boats, and the rhythm of the old city.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SOCIAL ===================== -->
+<section>
+  <div class="wrap">
+    <div class="head fade-in">
+      <p class="eyebrow">Follow &amp; Connect</p>
+      <h2>@Udaipur_Through_Jeets_Eyes</h2>
+    </div>
+    <div class="social-row fade-in">
+      <a class="social-chip" href="#" data-social="instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>Instagram</a>
+      <a class="social-chip" href="#" data-social="facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 9h3V6h-3c-2 0-3.5 1.5-3.5 3.5V12H8v3h2.5v6H14v-6h2.7l.3-3h-3v-2c0-.6.4-1 1-1z"/></svg>Facebook</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="band-dark" id="contact">
+  <div class="wrap">
+    <div class="head fade-in">
+      <p class="eyebrow">Contact / Plan Your Trip</p>
+      <h2>Let's plan your journey.</h2>
+    </div>
+    <div class="contact-wrap fade-in">
+      <form id="planForm" style="background:var(--ivory);padding:36px;">
+        <div class="field-row">
+          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" required></div>
+          <div class="field"><label for="f-phone">WhatsApp / Phone</label><input id="f-phone" name="phone" type="tel" required></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" required></div>
+          <div class="field"><label for="f-hotelname">Your Hotel in Udaipur</label><input id="f-hotelname" name="hotelname" type="text" placeholder="Helps Jeet pick the start point"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="f-from">Travelling From</label><input id="f-from" name="from" type="text" placeholder="City, Country"></div>
+          <div class="field"><label for="f-dest">Destination</label><input id="f-dest" name="destination" type="text" placeholder="Udaipur, Rajasthan..."></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="f-dates">Travel Dates</label><input id="f-dates" name="dates" type="text" placeholder="e.g. 14–21 Dec"></div>
+          <div class="field"><label for="f-travellers">Number of Travellers</label><input id="f-travellers" name="travellers" type="number" min="1"></div>
+        </div>
+        <div class="field"><label for="f-interest">What Are You Interested In?</label>
+          <select id="f-interest" name="interest">
+            <option>Heritage Walk — morning</option><option>Heritage Walk — evening / sunset</option><option>Full day with City Palace</option>
+            <option>Village Tour</option><option>Art Tour</option><option>Spiritual Tour</option><option>Food &amp; Culture</option>
+            <option>Weddings &amp; Events</option><option>Hotel Stays</option><option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="f-budget">Budget Range</label><input id="f-budget" name="budget" type="text" placeholder="Optional"></div>
+          <div class="field"><label for="f-hotel">Hotel Required?</label>
+            <select id="f-hotel" name="hotel"><option>Yes</option><option>No</option><option>Not sure</option></select>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="f-transport">Transport Required?</label>
+            <select id="f-transport" name="transport"><option>Yes</option><option>No</option><option>Not sure</option></select>
+          </div>
+          <div class="field"><label for="f-event">Wedding / Event?</label>
+            <select id="f-event" name="event"><option>No</option><option>Yes</option></select>
+          </div>
+        </div>
+        <div class="field"><label for="f-notes">Additional Requirements</label><textarea id="f-notes" name="notes" rows="4"></textarea></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Plan My Trip</button>
+      </form>
+
+      <div class="contact-side">
+        <h3>Chat with Jeet</h3>
+        <p style="color:#A9C9C4;font-size:.9rem;margin-top:8px;">WhatsApp is the easiest way to book. Prefer email? That works too.</p>
+        <div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 5h4l2 5-2.5 1.5a11 11 0 005 5L13 14l5 2v4a2 2 0 01-2 2C9 22 2 15 2 9a2 2 0 012-2z"/></svg><a href="tel:+919166134447">+91 91661 34447</a></div>
+        <div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:travel.jeetudaipur@gmail.com">travel.jeetudaipur@gmail.com</a></div>
+        <div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Udaipur, Rajasthan, India</span></div>
+        <a href="https://wa.me/919166134447" target="_blank" rel="noopener" class="btn btn-gold">Chat with Jeet</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="foot-logo" src="logo/ravdaal-logo-reverse.svg" alt="Ravdaal — Udaipur with Jeet" width="238" height="64" style="background:transparent;">
+        <p>Wander Udaipur like a local.<br>Heritage walks and tours in Udaipur, Rajasthan.<br>Udaipur Through Jeet's Eyes.<br>Local Roots · Global Experience.</p>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <a href="#home">Home</a><a href="#heritage-walk">Heritage Walk</a><a href="#india">Udaipur</a><a href="#experiences">All Tours</a>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <a href="#experiences">Experiences</a><a href="#tours">Tours &amp; Travel</a><a href="#stays">Hotels &amp; Stays</a><a href="#events">Weddings &amp; Events</a>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <a href="#about">About Jeet</a><a href="#chronicles">Chronicles</a><a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Ravdaal · +91 91661 34447 · travel.jeetudaipur@gmail.com</span>
+      <div class="foot-legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cancellation / Booking Policy</a><a href="#">Disclaimer</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== STICKY MOBILE CTA ===================== -->
+<div class="sticky-cta">
+  <a href="https://wa.me/919166134447" target="_blank" rel="noopener" class="btn btn-primary">WhatsApp Jeet</a>
+  <a href="#contact" class="btn btn-outline">Plan My Trip</a>
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Reveal-on-scroll
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.12});
+  document.querySelectorAll('.fade-in').forEach(el=>io.observe(el));
+
+  // Contact form -> pushes a pre-filled WhatsApp message (enquiry-led booking)
+  document.getElementById('planForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(this).entries());
+    const msg = `Hi Jeet, I'd like to plan a trip.%0A` +
+      `Name: ${d.name||''}%0APhone: ${d.phone||''}%0AEmail: ${d.email||''}%0A` +
+      `From: ${d.from||''}%0AHotel in Udaipur: ${d.hotelname||''}%0ADestination: ${d.destination||''}%0ADates: ${d.dates||''}%0A` +
+      `Travellers: ${d.travellers||''}%0AInterest: ${d.interest||''}%0ABudget: ${d.budget||''}%0A` +
+      `Hotel needed: ${d.hotel||''}%0ATransport needed: ${d.transport||''}%0AWedding/Event: ${d.event||''}%0A` +
+      `Notes: ${d.notes||''}`;
+    window.open(`https://wa.me/919166134447?text=${msg}`, '_blank');
+  });
+
+  // Mobile menu (simple show/hide of nav links as a dropdown)
+  const burger = document.getElementById('burgerBtn');
+  burger.addEventListener('click', ()=>{
+    const nav = document.querySelector('nav.links');
+    const open = nav.style.display === 'flex';
+    nav.style.display = open ? 'none' : 'flex';
+    nav.style.cssText += open ? '' : 'position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#FBF6EC;padding:20px 24px;border-bottom:1px solid #0E565330;gap:14px;';
+    burger.setAttribute('aria-expanded', String(!open));
+  });
+
+  // ---- CONFIGURATION: real social profile URLs ----
+  const SOCIAL_URLS = {
+    instagram: "https://www.instagram.com/udaipur_through_jeets_eyes",
+    facebook: "https://www.facebook.com/share/18Hu3efkVn/"
+  };
+  document.querySelectorAll('[data-social]').forEach(a=>{
+    const key = a.getAttribute('data-social');
+    if(SOCIAL_URLS[key]){ a.href = SOCIAL_URLS[key]; a.target = '_blank'; a.rel = 'noopener'; }
+  });
+</script>
+</body>
+</html>
