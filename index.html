@@ -170,6 +170,13 @@
   .stat-row{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
   .stat b{display:block;font-family:'Lora',Georgia,serif;font-size:1.7rem;color:var(--navy);}
   .stat span{font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);}
+  .team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:40px;max-width:900px;margin-inline:auto;}
+  @media(max-width:700px){.team{grid-template-columns:1fr;}}
+  .member{background:var(--ivory);border:1px solid var(--line);padding:30px 28px;text-align:center;}
+  .member .avatar{width:132px;height:132px;border-radius:50%;margin:0 auto 18px;background:var(--navy-deep) center/cover;display:flex;align-items:center;justify-content:center;color:var(--gold-soft);font-family:'Lora',Georgia,serif;font-size:2.2rem;font-style:italic;}
+  .member h3{font-size:1.3rem;}
+  .member .role{font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-top:6px;}
+  .member p{margin-top:12px;color:#4a4b44;font-size:.95rem;}
   .meet .lead{font-family:'Lora',Georgia,serif;font-size:1.22rem;line-height:1.5;color:var(--navy);}
   .journey{list-style:none;margin:26px 0 0;padding:0;border-left:2px solid var(--line);max-width:52ch;}
   .journey li{position:relative;padding:0 0 18px 22px;}
@@ -344,6 +351,7 @@
       <a href="#experiences">Tours</a>
       <a href="#excursions">Excursions</a>
       <a href="#about">About Jeet</a>
+      <a href="#team">Our Team</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="header-cta">
@@ -412,6 +420,31 @@
         <div class="stat"><b>Mewar</b><span>Born &amp; raised</span></div>
       </div>
       <a href="#contact" class="btn btn-primary" style="margin-top:32px;">Walk with Jeet</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MEET OUR TEAM ===================== -->
+<section id="team" style="background:var(--ivory-2);">
+  <div class="wrap">
+    <div class="head center fade-in">
+      <p class="eyebrow">Meet Our Team · Udaipur</p>
+      <h2>Local experts who call Udaipur home.</h2>
+      <p>Every Ravdaal walk is led by someone born into Mewar's culture — never a script, always a story.</p>
+    </div>
+    <div class="team fade-in">
+      <div class="member">
+        <div class="avatar" aria-hidden="true">UC</div>
+        <h3>Upasana Choubisa</h3>
+        <p class="role">Local Expert · Women Travellers</p>
+        <p>A woman's view of Udaipur — its markets, temples, rituals and family life — for solo women travellers, female friends and families who would like a female guide.</p>
+      </div>
+      <div class="member">
+        <div class="avatar" role="img" aria-label="Jitendra Choubisa" style="background-image:url('assets/jeet-portrait.jpg');"></div>
+        <h3>Jitendra (Jeet) Choubisa</h3>
+        <p class="role">Founder · Local Expert</p>
+        <p>Born and raised in Mewar, with 13+ years in hospitality and travel — from Fatehgarh Palace and SITA to the Tower of London.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -486,8 +519,9 @@
       <div class="card"><img class="card-img" src="assets/jeet-2519.jpg" alt="Jeet with a cycling group in the countryside outside Udaipur" loading="lazy" style="object-position:center 40%;"><span class="num">10</span><h3>Countryside Bike Tours</h3><p>Ride out past lakes, fields and villages to the Udaipur most visitors never see.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Countryside%20Bike%20Tours." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
       <div class="card"><div class="card-img ph" aria-hidden="true">Eklingji · Nagda</div><span class="num">11</span><h3>Eklingji &amp; Nagda Heritage Walk</h3><p>The temple of Eklingji, guardian deity of Mewar, and the carved Sas-Bahu temples of Nagda, the old capital, beside Bagela Lake.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Eklingji%20and%20Nagda%20Heritage%20Walk." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
       <div class="card"><div class="card-img ph" aria-hidden="true">Kumbhalgarh · Chittorgarh</div><span class="num">12</span><h3>Excursions across Mewar</h3><p>Day trips to Kumbhalgarh, Ranakpur, Chittorgarh, Haldighati and Nathdwara — or a few days through Mewar.</p><a class="card-cta" href="#excursions">See excursions &amp; itineraries →</a></div>
-      <div class="card card-half"><div class="card-img ph" aria-hidden="true">Holi · Diwali · Gangaur</div><span class="num">13</span><h3>Festive Experiences</h3><p>Holi, Diwali, Gangaur, Navratri and more — celebrate Mewar's festivals the way local families do. Dates change every year, so message Jeet for this year's.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20celebrate%20a%20festival%20in%20Udaipur." target="_blank" rel="noopener">Ask about festival dates →</a></div>
-      <div class="card card-half"><img class="card-img" src="assets/jeet-0378.jpg" alt="Guests ready for a countryside bike tour" loading="lazy" style="object-position:center 30%;"><span class="num">14</span><h3>Something Else in Mind?</h3><p>Tell Jeet what you would love to see, and he will shape a tour around it.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%20have%20an%20idea%20for%20a%20tour%20in%20Udaipur%3A" target="_blank" rel="noopener">WhatsApp me your idea →</a></div>
+      <div class="card"><div class="card-img ph" aria-hidden="true">Holi · Diwali · Gangaur</div><span class="num">13</span><h3>Festive Experiences</h3><p>Holi, Diwali, Gangaur, Navratri and more — celebrate Mewar's festivals the way local families do. Dates change every year, so message Jeet for this year's.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20celebrate%20a%20festival%20in%20Udaipur." target="_blank" rel="noopener">Ask about festival dates →</a></div>
+      <div class="card"><img class="card-img" src="assets/jeet-0378.jpg" alt="Guests ready for a countryside bike tour" loading="lazy" style="object-position:center 30%;"><span class="num">14</span><h3>Something Else in Mind?</h3><p>Tell Jeet what you would love to see, and he will shape a tour around it.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%20have%20an%20idea%20for%20a%20tour%20in%20Udaipur%3A" target="_blank" rel="noopener">WhatsApp me your idea →</a></div>
+      <div class="card card-half"><div class="card-img ph" aria-hidden="true">Women-friendly walks</div><span class="num">15</span><h3>A Woman Local Expert for Women Travellers</h3><p>Travelling solo, with female friends or simply prefer a woman guide? Ask for a female local expert. Explore Udaipur's markets, ghats, temples and homes at ease — with someone who knows the city, its customs and how to make women travellers feel at home.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%2C%20I%27m%20a%20woman%20travelling%20to%20Udaipur%20and%20I%27d%20like%20a%20female%20local%20expert." target="_blank" rel="noopener">Ask for a female local expert →</a></div>
     </div>
     <div class="fade-in" style="text-align:center;margin-top:40px;">
       <p style="color:#4a4b44;margin:0 0 16px;">Every tour is private — tell Jeet your dates and your group, and he will shape it around you.</p>
@@ -674,7 +708,7 @@
           <select id="f-interest" name="interest">
             <option>Heritage Walk — morning</option><option>Heritage Walk — evening / sunset</option><option>Full day with City Palace</option>
             <option>Village Tour</option><option>Art Tour</option><option>Spiritual Tour</option><option>Food &amp; Culture</option>
-            <option>Sundowner with Sparkling Wine</option><option>Eklingji &amp; Nagda Heritage Walk</option><option>Excursions / Mewar itinerary</option><option>Festive Experience</option>
+            <option>Sundowner with Sparkling Wine</option><option>Eklingji &amp; Nagda Heritage Walk</option><option>Excursions / Mewar itinerary</option><option>Festive Experience</option><option>Female local expert</option>
             <option>Weddings &amp; Events</option><option>Hotel Stays</option><option>Not sure yet</option>
           </select>
         </div>
@@ -723,7 +757,7 @@
       </div>
       <div>
         <h5>Company</h5>
-        <a href="#about">About Jeet</a><a href="#chronicles">Chronicles</a><a href="#contact">Contact</a>
+        <a href="#about">About Jeet</a><a href="#team">Our Team</a><a href="#chronicles">Chronicles</a><a href="#contact">Contact</a>
       </div>
     </div>
     <div class="foot-bottom">
