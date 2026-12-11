@@ -184,6 +184,9 @@
   .card .num{font-family:'Lora',Georgia,serif;font-style:italic;color:var(--rust);font-size:1rem;}
   .card h3{font-size:1.15rem;margin-top:14px;font-weight:500;}
   .card p{margin-top:10px;font-size:.9rem;color:#55564d;}
+  .card .card-img{display:block;width:calc(100% + 52px);max-width:none;height:220px;object-fit:cover;margin:-32px -26px 22px;}
+  .card .card-img.ph{display:flex;align-items:center;justify-content:center;background:var(--navy-deep);color:var(--gold-soft);font-family:'Lora',Georgia,serif;font-style:italic;font-size:1.3rem;text-align:center;padding:0 20px;}
+  .walk-card .card-img{display:block;width:calc(100% + 56px);max-width:none;height:260px;object-fit:cover;margin:-30px -28px 22px;}
 
   /* dark band (Udaipur through Jeet's eyes) */
   .band-dark{background:var(--navy-deep);color:var(--ivory-2);}
@@ -287,6 +290,8 @@
   #experiences .cards{background:transparent;border:0;gap:1px;}
   #experiences .card{box-shadow:0 0 0 1px var(--line);}
   #experiences .card-wide{grid-column:1/-1;background:var(--ivory);}
+  @media(min-width:1100px){#experiences .card-half{grid-column:span 2;} #experiences .card-half .card-img{height:300px;}}
+  #experiences .card-wide .card-img{height:340px;}
   #experiences .card-wide > p{flex:0;}
   .card-cta{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;
     margin-top:18px;padding:9px 14px;background:var(--rust);color:var(--ivory);font-size:.8rem;font-weight:600;
@@ -329,6 +334,8 @@
       <a href="#home">Home</a>
       <a href="#heritage-walk">Heritage Walk</a>
       <a href="#experiences">Tours</a>
+      <a href="#excursions">Excursions</a>
+      <a href="#festivals">Festivals</a>
       <a href="#about">About Jeet</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -383,7 +390,8 @@
       <p class="eyebrow">Meet Jeet</p>
       <h2>Local roots. Global experience.</h2>
       <p>Jeet was born and raised in Mewar, and Udaipur has always been home. He grew up among its lakes, lanes, ghats and markets — the same places he now shares with travellers.</p>
-      <p>For more than 13 years he has worked in hospitality and travel: in luxury hospitality in Udaipur, with the Travel Corporation of India (SITA), and in London, where he worked in admissions at the Tower of London for Historic Royal Palaces, welcoming visitors from all over the world.</p>
+      <p>His family, the Choubisas, are Brahmins of the teaching tradition, with a lineage connected to the royal family of Mewar. That inheritance of learning, ritual and Mewar's history is what he brings to every walk.</p>
+      <p>For more than 13 years he has worked in hospitality and travel. He began in luxury hospitality at <b>Fatehgarh Palace</b> in Udaipur, then moved into travel with <b>SITA (Travel Corporation of India)</b>. Most recently he worked in London, in admissions at the <b>Tower of London</b> for Historic Royal Palaces, welcoming visitors from all over the world.</p>
       <p>He holds a degree in hospitality and an MSc in International Tourism Planning and Management from the University of Bedfordshire.</p>
       <p>Today he brings that experience home. Every walk with Jeet is personal and unhurried — Udaipur as a local knows it, shared with the care of someone who has welcomed the world.</p>
       <div class="stat-row">
@@ -425,24 +433,6 @@
       </div>
     </div>
 
-    <div class="price-grid fade-in">
-      <div class="price">
-        <p class="eyebrow">Half day · 2–3 hours</p>
-        <div class="amt">₹2,500</div>
-        <p>The heritage walk, morning or evening. Tea and breakfast included.</p>
-      </div>
-      <div class="price">
-        <p class="eyebrow">Full day · with City Palace</p>
-        <div class="amt">₹3,500<small>for a couple</small></div>
-        <p>The heritage walk plus a visit to the City Palace. City Palace tickets are paid directly at the palace.</p>
-      </div>
-      <div class="price">
-        <p class="eyebrow">Groups &amp; FITs</p>
-        <div class="amt" style="font-size:1.6rem;">On request</div>
-        <p>All walks are private. Prices for groups depend on group size — message Jeet with your numbers.</p>
-      </div>
-    </div>
-
     <div class="policy fade-in">
       <div>
         <h4>How to book</h4>
@@ -472,23 +462,110 @@
       <p>Every walk is private and planned with you — for couples, families, FITs and groups.</p>
     </div>
     <div class="cards fade-in">
-      <div class="card"><span class="num">01</span><h3>Heritage Walk</h3><p>Two to three hours through the old city — how Udaipur was built, its lakes, lanes and buildings, and the stories behind them.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Heritage%20Walk." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
-      <div class="card"><span class="num">02</span><h3>Market Walks</h3><p>Jewellers, spice sellers, utensil makers, cloth and shoe shops — the old bazaars as the city goes about its day.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Market%20Walks." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
-      <div class="card"><span class="num">03</span><h3>Sunset &amp; Evening Walk</h3><p>Golden light on the lakes and the old city slowing down as evening falls.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Sunset%20%26%20Evening%20Walk." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
-      <div class="card"><span class="num">04</span><h3>Village Tour</h3><p>Step beyond the city into rural Mewar — village homes, farms and daily life far from the tourist trail.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Village%20Tour." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
-      <div class="card"><span class="num">05</span><h3>Art Tour</h3><p>The art and craft traditions of Mewar, and the people who keep them alive.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Art%20Tour." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
-      <div class="card"><span class="num">06</span><h3>Spiritual Tour</h3><p>Temples, ghats and the rituals and prayers at the heart of daily life in Udaipur.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Spiritual%20Tour." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
-      <div class="card"><span class="num">07</span><h3>Food Demo — Authentic Indian Food</h3><p>Cook and taste real Rajasthani dishes, with the stories and spices behind every recipe.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Food%20Demo." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
-      <div class="card"><span class="num">08</span><h3>Hiking &amp; Camping</h3><p>Trails through the Aravalli hills, open skies and nights under the stars beyond the city.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Hiking%20%26%20Camping." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
-      <div class="card"><span class="num">09</span><h3>Countryside Bike Tours</h3><p>Ride out past lakes, fields and villages to the Udaipur most visitors never see.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Countryside%20Bike%20Tours." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
-      <div class="card"><span class="num">10</span><h3>Weddings &amp; Events</h3><p>From guest stays to local touches — celebrations in Udaipur, coordinated with care.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Weddings%20%26%20Events." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
-      <div class="card"><span class="num">11</span><h3>Hotel Booking</h3><p>Handpicked stays to suit your trip, your style and your budget.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20the%20Hotel%20Booking." target="_blank" rel="noopener">WhatsApp me to know the price →</a></div>
-      <div class="card"><span class="num">12</span><h3>Excursions <span class="soon">Coming soon</span></h3><p>Day trips to the great forts of Kumbhalgarh and Chittorgarh.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Kumbhalgarh%20and%20Chittorgarh%20excursions." target="_blank" rel="noopener">WhatsApp me to know more →</a></div>
-      <div class="card card-wide"><span class="num">13</span><h3>Something Else in Mind?</h3><p>Tell Jeet what you would love to see, and he will shape a tour around it.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%20have%20an%20idea%20for%20a%20tour%20in%20Udaipur%3A" target="_blank" rel="noopener">WhatsApp me your idea →</a></div>
+      <div class="card"><img class="card-img" src="assets/jeet-2689.jpg" alt="A carved, turquoise haveli door in the old city" loading="lazy" style="object-position:center;"><span class="num">01</span><h3>Heritage Walk</h3><p>Two to three hours through the old city — how Udaipur was built, its lakes, lanes and buildings, and the stories behind them.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Heritage%20Walk." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+      <div class="card"><img class="card-img" src="assets/jeet-5585.jpg" alt="The chilli and spice market" loading="lazy" style="object-position:center;"><span class="num">02</span><h3>Market Walks</h3><p>Jewellers, spice sellers, utensil makers, cloth and shoe shops — the old bazaars as the city goes about its day.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Market%20Walks." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+      <div class="card"><img class="card-img" src="assets/city-palace-udaipur-hero-w1800.jpg" alt="The City Palace above Lake Pichola" loading="lazy" style="object-position:65% 40%;"><span class="num">03</span><h3>Sunset &amp; Evening Walk</h3><p>Golden light on the lakes and the old city slowing down as evening falls.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Sunset%20%26%20Evening%20Walk." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+      <div class="card"><div class="card-img ph" aria-hidden="true">Sundowner</div><span class="num">04</span><h3>Sundowner with Sparkling Wine</h3><p>End the day at a quiet viewpoint over the lakes and the Aravallis, with a chilled glass of sparkling wine as the sun goes down. Non-alcoholic bubbles on request.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Sundowner%20with%20Sparkling%20Wine." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+      <div class="card"><img class="card-img" src="assets/jeet-1404.jpg" alt="A guest with a local farmer in the fields" loading="lazy" style="object-position:center 30%;"><span class="num">05</span><h3>Village Tour</h3><p>Step beyond the city into rural Mewar — village homes, farms and daily life far from the tourist trail.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Village%20Tour." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+      <div class="card"><img class="card-img" src="assets/jeet-1745.jpg" alt="Guests watching a local potter at work" loading="lazy" style="object-position:center;"><span class="num">06</span><h3>Art Tour</h3><p>The art and craft traditions of Mewar, and the people who keep them alive.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Art%20Tour." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+      <div class="card"><img class="card-img" src="assets/jeet-5514.jpg" alt="Women preparing marigold offerings" loading="lazy" style="object-position:center;"><span class="num">07</span><h3>Spiritual Tour</h3><p>Temples, ghats and the rituals and prayers at the heart of daily life in Udaipur.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Spiritual%20Tour." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+      <div class="card"><img class="card-img" src="assets/jeet-2626.jpg" alt="Fresh produce at the morning vegetable market" loading="lazy" style="object-position:center;"><span class="num">08</span><h3>Food Demo — Authentic Indian Food</h3><p>Cook and taste real Rajasthani dishes, with the stories and spices behind every recipe.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Food%20Demo." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+      <div class="card"><img class="card-img" src="assets/jeet-2514.jpg" alt="Jeet walking with guests through the fields beyond the city" loading="lazy" style="object-position:center 0%;"><span class="num">09</span><h3>Hiking &amp; Camping</h3><p>Trails through the Aravalli hills, open skies and nights under the stars beyond the city.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Hiking%20%26%20Camping." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+      <div class="card"><img class="card-img" src="assets/jeet-2519.jpg" alt="Jeet with a cycling group in the countryside outside Udaipur" loading="lazy" style="object-position:center 40%;"><span class="num">10</span><h3>Countryside Bike Tours</h3><p>Ride out past lakes, fields and villages to the Udaipur most visitors never see.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Countryside%20Bike%20Tours." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+      <div class="card"><div class="card-img ph" aria-hidden="true">Eklingji · Nagda</div><span class="num">11</span><h3>Eklingji &amp; Nagda Heritage Walk</h3><p>The temple of Eklingji, guardian deity of Mewar, and the carved Sas-Bahu temples of Nagda, the old capital, beside Bagela Lake.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Eklingji%20and%20Nagda%20Heritage%20Walk." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+      <div class="card"><div class="card-img ph" aria-hidden="true">Kumbhalgarh · Chittorgarh</div><span class="num">12</span><h3>Excursions across Mewar</h3><p>Day trips to Kumbhalgarh, Ranakpur, Chittorgarh, Haldighati and Nathdwara — or a few days through Mewar.</p><a class="card-cta" href="#excursions">See excursions &amp; itineraries →</a></div>
+      <div class="card card-half"><div class="card-img ph" aria-hidden="true">Holi · Diwali · Gangaur</div><span class="num">13</span><h3>Festive Experiences</h3><p>Holi, Diwali, Gangaur and more — celebrate Mewar's festivals the way local families do.</p><a class="card-cta" href="#festivals">See festivals →</a></div>
+      <div class="card card-half"><img class="card-img" src="assets/jeet-0378.jpg" alt="Guests ready for a countryside bike tour" loading="lazy" style="object-position:center 30%;"><span class="num">14</span><h3>Something Else in Mind?</h3><p>Tell Jeet what you would love to see, and he will shape a tour around it.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%20have%20an%20idea%20for%20a%20tour%20in%20Udaipur%3A" target="_blank" rel="noopener">WhatsApp me your idea →</a></div>
     </div>
     <div class="fade-in" style="text-align:center;margin-top:40px;">
-      <p style="color:#4a4b44;margin:0 0 16px;">Prices depend on the tour, the date and the size of your group.</p>
-      <a href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20the%20price%20for%20a%20tour%20in%20Udaipur." target="_blank" rel="noopener" class="btn btn-primary">WhatsApp me to know the price</a>
+      <p style="color:#4a4b44;margin:0 0 16px;">Every tour is private — tell Jeet your dates and your group, and he will shape it around you.</p>
+      <a href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20plan%20a%20tour%20in%20Udaipur." target="_blank" rel="noopener" class="btn btn-primary">WhatsApp Jeet</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FESTIVE EXPERIENCES ===================== -->
+<section id="festivals">
+  <div class="wrap">
+    <div class="head center fade-in">
+      <p class="eyebrow">Festive Experiences</p>
+      <h2>Celebrate Mewar's festivals with a local.</h2>
+      <p>Udaipur is at its most alive during its festivals. Join in the way the neighbourhood does — the rituals, the food, the music and the people — with Jeet explaining what it all means.</p>
+    </div>
+    <div class="cards fade-in">
+      <div class="card"><span class="num">Feb · Mar</span><h3>Holi</h3><p>Holika Dahan bonfires in the old city on the eve, then a morning of colours, music and festive sweets.</p></div>
+      <div class="card"><span class="num">Oct · Nov</span><h3>Diwali</h3><p>Oil lamps on havelis and ghats, rangoli at doorsteps, Lakshmi puja and the old city glowing over the lakes.</p></div>
+      <div class="card"><span class="num">Mar · Apr</span><h3>Gangaur &amp; the Mewar Festival</h3><p>Udaipur's own festival — women carry Gauri to Gangaur Ghat, with processions and boats on Lake Pichola.</p></div>
+      <div class="card"><span class="num">Sep · Oct</span><h3>Navratri &amp; Dussehra</h3><p>Nine nights of garba and dandiya, temple aartis, and Ravan's effigy burning on Dussehra.</p></div>
+      <div class="card"><span class="num">Jul · Aug</span><h3>Hariyali Amavasya &amp; Teej</h3><p>The monsoon fairs by Fateh Sagar and Sahelion ki Bari — swings, green leheriya and festive food.</p></div>
+      <div class="card"><span class="num">January</span><h3>Makar Sankranti</h3><p>Kites over every rooftop of the old city, and sesame sweets shared between neighbours.</p></div>
+      <div class="card"><span class="num">December</span><h3>Shilpgram Utsav</h3><p>The crafts fair at Shilpgram — artisans, folk music and dance from across western India.</p></div>
+      <div class="card"><span class="num">Any time</span><h3>Your Own Celebration</h3><p>Birthdays, anniversaries or a family occasion — marked with local rituals, music and food.</p></div>
+    </div>
+    <div class="fade-in" style="text-align:center;margin-top:40px;">
+      <p style="color:#4a4b44;margin:0 0 16px;">Festival dates follow the Hindu calendar and change every year — message Jeet for this year's dates.</p>
+      <a href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20celebrate%20a%20festival%20in%20Udaipur." target="_blank" rel="noopener" class="btn btn-primary">Ask about festival dates</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXCURSIONS & MEWAR ITINERARIES ===================== -->
+<section id="excursions" style="background:var(--ivory-2);">
+  <div class="wrap">
+    <div class="head fade-in">
+      <p class="eyebrow">Excursions &amp; Mewar Itineraries</p>
+      <h2>Beyond Udaipur, into the heart of Mewar.</h2>
+      <p>Mewar's story doesn't end at the city walls. Its temples, forts and battlefields are a short drive away — walked and explained by someone from Mewar.</p>
+    </div>
+    <div class="walk-grid fade-in">
+      <div class="walk-card">
+        <p class="eyebrow">Heritage walk · Half day</p>
+        <h3>Eklingji &amp; Nagda</h3>
+        <p>About 40 minutes north of Udaipur. Eklingji is the temple of Shiva as Eklingnath, the guardian deity of Mewar — the Maharanas ruled as his diwan, his regents. A short walk away lies Nagda, the old capital of Mewar, with the finely carved Sas-Bahu temples on the edge of Bagela Lake.</p>
+        <ul>
+          <li>Eklingji temple complex and its rituals</li>
+          <li>Nagda village and the Sas-Bahu temples</li>
+          <li>Stories of Bappa Rawal and the founding of Mewar</li>
+        </ul>
+        <p style="font-size:.86rem;">Photography is not allowed inside the Eklingji temple, and modest dress is expected.</p>
+      </div>
+      <div class="walk-card">
+        <p class="eyebrow">Day excursions</p>
+        <h3>Forts, temples and battlefields</h3>
+        <ul>
+          <li><b>Kumbhalgarh &amp; Ranakpur</b> — the great walled hill fort and the marble Jain temple of Ranakpur</li>
+          <li><b>Chittorgarh</b> — Mewar's first great fort and its stories of Rani Padmini and Meera Bai</li>
+          <li><b>Haldighati &amp; Nathdwara</b> — the battlefield of Maharana Pratap and the temple town of Shrinathji</li>
+          <li><b>Villages of Mewar</b> — farms, craftspeople and rural life beyond the city</li>
+        </ul>
+        <p>Transport can be arranged for every excursion — just ask.</p>
+      </div>
+    </div>
+    <div class="walk-grid fade-in" style="margin-top:20px;">
+      <div class="walk-card">
+        <p class="eyebrow">Itinerary · 3 days</p>
+        <h3>A taste of Mewar</h3>
+        <ul>
+          <li><b>Day 1</b> — Morning heritage walk through the old city; sundowner with sparkling wine</li>
+          <li><b>Day 2</b> — Eklingji &amp; Nagda heritage walk; afternoon at Haldighati</li>
+          <li><b>Day 3</b> — Kumbhalgarh Fort and the Ranakpur temple</li>
+        </ul>
+      </div>
+      <div class="walk-card">
+        <p class="eyebrow">Itinerary · 5 days</p>
+        <h3>The heart of Mewar</h3>
+        <ul>
+          <li><b>Day 1</b> — Heritage walk and the City Palace</li>
+          <li><b>Day 2</b> — Eklingji &amp; Nagda; evening sundowner</li>
+          <li><b>Day 3</b> — Kumbhalgarh &amp; Ranakpur</li>
+          <li><b>Day 4</b> — Chittorgarh</li>
+          <li><b>Day 5</b> — Village tour and a food demo of Mewari dishes</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fade-in" style="margin-top:32px;">
+      <p style="color:#4a4b44;margin:0 0 16px;">These are starting points — every itinerary is shaped around your interests, pace and dates.</p>
+      <a href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20plan%20a%20Mewar%20itinerary." target="_blank" rel="noopener" class="btn btn-primary">Plan my Mewar itinerary</a>
     </div>
   </div>
 </section>
@@ -560,7 +637,7 @@
       <h2>Moments from the walks.</h2>
     </div>
     <div class="gal-cats fade-in">
-      <span>Udaipur</span><span>Rajasthan</span><span>Markets</span><span>Food</span><span>Nature</span><span>Lakes</span><span>Events</span>
+      <span>Udaipur</span><span>Rajasthan</span><span>Markets</span><span>Food</span><span>Nature</span><span>Lakes</span><span>Festivals</span>
     </div>
     <div class="gal-masonry fade-in">
       <img src="assets/jeet-2626.jpg" alt="Morning at the vegetable market in the old city" loading="lazy">
@@ -636,22 +713,20 @@
           <select id="f-interest" name="interest">
             <option>Heritage Walk — morning</option><option>Heritage Walk — evening / sunset</option><option>Full day with City Palace</option>
             <option>Village Tour</option><option>Art Tour</option><option>Spiritual Tour</option><option>Food &amp; Culture</option>
+            <option>Sundowner with Sparkling Wine</option><option>Eklingji &amp; Nagda Heritage Walk</option><option>Excursions / Mewar itinerary</option><option>Festive Experience</option>
             <option>Weddings &amp; Events</option><option>Hotel Stays</option><option>Not sure yet</option>
           </select>
         </div>
         <div class="field-row">
-          <div class="field"><label for="f-budget">Budget Range</label><input id="f-budget" name="budget" type="text" placeholder="Optional"></div>
           <div class="field"><label for="f-hotel">Hotel Required?</label>
             <select id="f-hotel" name="hotel"><option>Yes</option><option>No</option><option>Not sure</option></select>
           </div>
-        </div>
-        <div class="field-row">
           <div class="field"><label for="f-transport">Transport Required?</label>
             <select id="f-transport" name="transport"><option>Yes</option><option>No</option><option>Not sure</option></select>
           </div>
-          <div class="field"><label for="f-event">Wedding / Event?</label>
-            <select id="f-event" name="event"><option>No</option><option>Yes</option></select>
-          </div>
+        </div>
+        <div class="field"><label for="f-event">Wedding / Event?</label>
+          <select id="f-event" name="event"><option>No</option><option>Yes</option></select>
         </div>
         <div class="field"><label for="f-notes">Additional Requirements</label><textarea id="f-notes" name="notes" rows="4"></textarea></div>
         <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Plan My Trip</button>
@@ -683,7 +758,7 @@
       </div>
       <div>
         <h5>Services</h5>
-        <a href="#experiences">Experiences</a>
+        <a href="#experiences">Experiences</a><a href="#excursions">Excursions &amp; Itineraries</a><a href="#festivals">Festive Experiences</a>
       </div>
       <div>
         <h5>Company</h5>
@@ -719,7 +794,7 @@
     const msg = `Hi Jeet, I'd like to plan a trip.%0A` +
       `Name: ${d.name||''}%0APhone: ${d.phone||''}%0AEmail: ${d.email||''}%0A` +
       `From: ${d.from||''}%0AHotel in Udaipur: ${d.hotelname||''}%0ADestination: ${d.destination||''}%0ADates: ${d.dates||''}%0A` +
-      `Travellers: ${d.travellers||''}%0AInterest: ${d.interest||''}%0ABudget: ${d.budget||''}%0A` +
+      `Travellers: ${d.travellers||''}%0AInterest: ${d.interest||''}%0A` +
       `Hotel needed: ${d.hotel||''}%0ATransport needed: ${d.transport||''}%0AWedding/Event: ${d.event||''}%0A` +
       `Notes: ${d.notes||''}`;
     window.open(`https://wa.me/919166134447?text=${msg}`, '_blank');
