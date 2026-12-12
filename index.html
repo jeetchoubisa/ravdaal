@@ -95,6 +95,15 @@
   .foot-logo{height:64px;width:auto;display:block;}
   .logo-text{font-family:'Lora',Georgia,serif;font-size:1.05rem;letter-spacing:.02em;color:var(--navy);line-height:1.1;}
   .logo-text small{display:block;font-family:'DM Sans',system-ui,sans-serif;font-size:.6rem;letter-spacing:.22em;color:var(--rust);font-weight:600;margin-top:2px;}
+  .logo{flex-direction:column;align-items:flex-start;gap:3px;}
+  .logo-tag{font-family:'DM Sans',system-ui,sans-serif;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--rust);line-height:1.35;margin-left:65px;white-space:nowrap;}
+  @media(max-width:520px){.logo-tag{font-size:.5rem;letter-spacing:.1em;margin-left:0;}}
+  .foot-brand .logo-tag{display:inline-block;margin:10px 0 0;color:var(--gold-soft);}
+  .hl{color:var(--rust);font-weight:700;}
+  #policy .policy-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:8px;}
+  #policy h3{font-size:1.15rem;}
+  #policy ul{margin:10px 0 0;padding-left:18px;color:#4a4b44;font-size:.93rem;}
+  #policy li{margin:5px 0;}
   nav.links{display:flex;gap:28px;font-size:.86rem;font-weight:500;color:var(--navy);}
   nav.links a{opacity:.8;transition:opacity .2s;padding:4px 2px;border-bottom:1px solid transparent;}
   nav.links a:hover,nav.links a:focus-visible{opacity:1;border-bottom-color:var(--gold);outline:none;}
@@ -344,7 +353,7 @@
 <!-- ===================== HEADER ===================== -->
 <header>
   <div class="nav-row">
-    <a href="#home" class="logo" aria-label="Ravdaal — home"><img src="logo/ravdaal-logo.svg" alt="Ravdaal — Udaipur with Jeet" width="176" height="56"></a>
+    <a href="#home" class="logo" aria-label="Ravdaal — home"><img src="logo/ravdaal-logo.svg" alt="Ravdaal — Udaipur with Jeet" width="176" height="56"><span class="logo-tag">Heritage Walks &amp;<br>Countryside Escapes</span></a>
     <nav class="links" aria-label="Primary">
       <a href="#home">Home</a>
       <a href="#heritage-walk">Heritage Walk</a>
@@ -454,12 +463,12 @@
   <div class="wrap">
     <div class="head fade-in">
       <p class="eyebrow">The Heritage Walk</p>
-      <h2>Two to three hours through the old city of Udaipur.</h2>
+      <h2>A customised <span class="hl">heritage</span> walk through the old city of Udaipur.</h2>
       <p>How the city was built, its lakes and the Aravalli hills around it, the buildings, the culture and rituals, and the daily life of the old city. There is no fixed route — Jeet chooses the stops along the way, so every walk is shaped around you.</p>
     </div>
     <div class="walk-grid fade-in">
       <div class="walk-card">
-        <p class="eyebrow">Morning walk</p>
+        <p class="eyebrow">Morning <span class="hl">heritage</span> walk</p>
         <h3>The old city waking up</h3>
         <p>Early morning is when the markets open. Walk through them as the day begins:</p>
         <ul>
@@ -467,9 +476,9 @@
         </ul>
       </div>
       <div class="walk-card">
-        <p class="eyebrow">Evening walk</p>
+        <p class="eyebrow">Evening <span class="hl">heritage</span> walk</p>
         <h3>Lakes, light and the end of the day</h3>
-        <p>The same heritage walk later in the day — the city, the lakes and the Aravallis as the evening comes in. Also available as a sunset walk.</p>
+        <p>The same <span class="hl">heritage</span> walk later in the day — the city, the lakes and the Aravallis as the evening comes in. Also available as a sunset walk.</p>
         <p><b>Where we start</b> depends on your hotel:</p>
         <ul>
           <li>Near the lake and old city — from <b>Gangaur Ghat</b></li>
@@ -489,8 +498,7 @@
       <div>
         <h4>Cancellation</h4>
         <ul>
-          <li>48 hours or more before the walk: full refund</li>
-          <li>24 hours before the walk: 50% refund</li>
+          <li>Free cancellation up to 24 hours before your walk — see our <a href="#policy" style="text-decoration:underline;">booking &amp; cancellation policy</a></li>
         </ul>
       </div>
     </div>
@@ -507,7 +515,7 @@
       <p>Every walk is private and planned with you — for couples, families, FITs and groups.</p>
     </div>
     <div class="cards fade-in">
-      <div class="card"><img class="card-img" src="assets/jeet-city-palace.jpg" alt="Jeet at the City Palace, Udaipur" loading="lazy" style="object-position:center 40%;"><span class="num">01</span><h3>Heritage Walk</h3><p>Two to three hours through the old city — how Udaipur was built, its lakes, lanes and buildings, and the stories behind them.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Heritage%20Walk." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+      <div class="card"><img class="card-img" src="assets/jeet-city-palace.jpg" alt="Jeet at the City Palace, Udaipur" loading="lazy" style="object-position:center 40%;"><span class="num">01</span><h3><span class="hl">Heritage</span> Walk</h3><p>Customised to you — a walk through the old city: how Udaipur was built, its lakes, lanes and buildings, and the stories behind them.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Heritage%20Walk." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
       <div class="card"><img class="card-img" src="assets/jeet-5585.jpg" alt="The chilli and spice market" loading="lazy" style="object-position:center;"><span class="num">02</span><h3>Market Walks</h3><p>Jewellers, spice sellers, utensil makers, cloth and shoe shops — the old bazaars as the city goes about its day.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Market%20Walks." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
       <div class="card"><img class="card-img" src="assets/city-palace-udaipur-hero-w1800.jpg" alt="The City Palace above Lake Pichola" loading="lazy" style="object-position:65% 40%;"><span class="num">03</span><h3>Sunset &amp; Evening Walk</h3><p>Golden light on the lakes and the old city slowing down as evening falls.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Sunset%20%26%20Evening%20Walk." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
       <div class="card"><img class="card-img" src="assets/jeet-2008.jpg" alt="A sundowner set up by the lake below the Aravalli hills" loading="lazy" style="object-position:center 70%;"><span class="num">04</span><h3>Sundowner with Sparkling Wine</h3><p>End the day at a quiet viewpoint over the lakes and the Aravallis, with a chilled glass of sparkling wine as the sun goes down. Non-alcoholic bubbles on request.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Sundowner%20with%20Sparkling%20Wine." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
@@ -521,7 +529,8 @@
       <div class="card"><img class="card-img" src="assets/kumbhalgarh-fort.jpg" alt="Kumbhalgarh Fort on its hill" loading="lazy" style="object-position:center 60%;"><span class="num">12</span><h3>Excursions across Mewar</h3><p>Day trips to Kumbhalgarh, Ranakpur, Chittorgarh, Haldighati and Nathdwara — or a few days through Mewar.</p><a class="card-cta" href="#excursions">See excursions &amp; itineraries →</a></div>
       <div class="card"><div class="card-img ph" aria-hidden="true">Holi · Diwali · Gangaur</div><span class="num">13</span><h3>Festive Experiences</h3><p>Holi, Diwali, Gangaur, Navratri and more — celebrate Mewar's festivals the way local families do. Dates change every year, so message Jeet for this year's.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20celebrate%20a%20festival%20in%20Udaipur." target="_blank" rel="noopener">Ask about festival dates →</a></div>
       <div class="card"><div class="card-img ph" aria-hidden="true">Women-friendly walks</div><span class="num">14</span><h3>A Woman Local Expert for Women Travellers</h3><p>Travelling solo, with female friends or simply prefer a woman guide? Ask for a female local expert. Explore Udaipur's markets, ghats, temples and homes at ease — with someone who knows the city, its customs and how to make women travellers feel at home.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%2C%20I%27m%20a%20woman%20travelling%20to%20Udaipur%20and%20I%27d%20like%20a%20female%20local%20expert." target="_blank" rel="noopener">Ask for a female local expert →</a></div>
-      <div class="card card-half"><img class="card-img" src="assets/jeet-0353.jpg" alt="Jeet with a guest on a Royal Enfield in Udaipur" loading="lazy" style="object-position:center 30%;"><span class="num">15</span><h3>Something Else in Mind?</h3><p>Tell Jeet what you would love to see, and he will shape a tour around it.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%20have%20an%20idea%20for%20a%20tour%20in%20Udaipur%3A" target="_blank" rel="noopener">WhatsApp me your idea →</a></div>
+      <div class="card card-half"><img class="card-img" src="assets/aravalli-view.jpg" alt="Open countryside and the Aravalli hills outside Udaipur" loading="lazy" style="object-position:center 60%;"><span class="num">15</span><h3>Wellness in the Countryside</h3><p>Slow down between the farms and fields of a rural village outside Udaipur. Sit back with a hot or cold drink, breathe the fresh country air and rejuvenate, far from the bustle of the city.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%27d%20like%20to%20know%20more%20about%20Wellness%20in%20the%20Countryside." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+      <div class="card card-wide"><img class="card-img" src="assets/jeet-0353.jpg" alt="Jeet with a guest on a Royal Enfield in Udaipur" loading="lazy" style="object-position:center 30%;"><span class="num">16</span><h3>Something Else in Mind?</h3><p>Tell Jeet what you would love to see, and he will shape a tour around it.</p><a class="card-cta" href="https://wa.me/919166134447?text=Hi%20Jeet%2C%20I%20have%20an%20idea%20for%20a%20tour%20in%20Udaipur%3A" target="_blank" rel="noopener">WhatsApp me your idea →</a></div>
     </div>
     <div class="fade-in" style="text-align:center;margin-top:40px;">
       <p style="color:#4a4b44;margin:0 0 16px;">Every tour is private — tell Jeet your dates and your group, and he will shape it around you.</p>
@@ -646,6 +655,7 @@
     </div>
     <p class="fade-in" style="text-align:center;color:#4a4b44;max-width:56ch;margin:0 auto;">Guest reviews are on their way to TripAdvisor and Google. Walked with Jeet? He would love to hear from you.</p>
     <div style="text-align:center;margin-top:32px;" class="fade-in">
+      <a href="https://share.google/RrP9SThpPJnMM3fPP" target="_blank" rel="noopener" class="btn btn-primary">Review us on Google</a>
       <a href="#contact" class="btn btn-outline">Share Your Experience</a>
     </div>
   </div>
@@ -709,7 +719,7 @@
           <select id="f-interest" name="interest">
             <option>Heritage Walk — morning</option><option>Heritage Walk — evening / sunset</option><option>Full day with City Palace</option>
             <option>Village Tour</option><option>Art Tour</option><option>Spiritual Tour</option><option>Food &amp; Culture</option>
-            <option>Sundowner with Sparkling Wine</option><option>Eklingji &amp; Nagda Heritage Walk</option><option>Excursions / Mewar itinerary</option><option>Festive Experience</option><option>Female local expert</option>
+            <option>Sundowner with Sparkling Wine</option><option>Eklingji &amp; Nagda Heritage Walk</option><option>Excursions / Mewar itinerary</option><option>Festive Experience</option><option>Female local expert</option><option>Wellness in the Countryside</option>
             <option>Weddings &amp; Events</option><option>Hotel Stays</option><option>Not sure yet</option>
           </select>
         </div>
@@ -740,12 +750,49 @@
   </div>
 </section>
 
+<!-- ===================== BOOKING & CANCELLATION POLICY ===================== -->
+<section id="policy" style="background:var(--ivory-2);">
+  <div class="wrap">
+    <div class="head fade-in">
+      <p class="eyebrow">Good to know</p>
+      <h2>Booking &amp; cancellation policy.</h2>
+      <p>Plans change. Our policy follows the standard most travellers know from Tripadvisor and Viator.</p>
+    </div>
+    <div class="policy-grid fade-in">
+      <div>
+        <h3>Booking</h3>
+        <ul>
+          <li>Book on WhatsApp (+91 91661 34447) or by email (travel.jeetudaipur@gmail.com)</li>
+          <li>Every walk and tour is private and planned with you — the route, timing and pace are agreed before the day</li>
+          <li>Your booking is confirmed once Jeet replies to confirm the date, time and meeting point</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Cancellation by you</h3>
+        <ul>
+          <li>Cancel at least 24 hours before the start time: full refund</li>
+          <li>Less than 24 hours before, or no-show: no refund</li>
+          <li>Need a different day? Ask — we will always try to move your booking instead</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Cancellation by us</h3>
+        <ul>
+          <li>If we have to cancel because of bad weather, safety, a local event or illness, you can choose a new date or a full refund</li>
+          <li>Bookings made through Tripadvisor, Viator or another platform follow that platform's cancellation policy</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===================== FOOTER ===================== -->
 <footer>
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
         <img class="foot-logo" src="logo/ravdaal-logo-reverse.svg" alt="Ravdaal — Udaipur with Jeet" width="238" height="64" style="background:transparent;">
+        <span class="logo-tag">Heritage Walks &amp; Countryside Escapes</span>
         <p>Wander Udaipur like a local.<br>Heritage walks and tours in Udaipur, Rajasthan.<br>Udaipur Through Jeet's Eyes.<br>Local Roots · Global Experience.</p>
       </div>
       <div>
@@ -763,7 +810,7 @@
     </div>
     <div class="foot-bottom">
       <span>© <span id="year"></span> Ravdaal · +91 91661 34447 · travel.jeetudaipur@gmail.com</span>
-      <div class="foot-legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cancellation / Booking Policy</a><a href="#">Disclaimer</a></div>
+      <div class="foot-legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#policy">Cancellation / Booking Policy</a><a href="#">Disclaimer</a></div>
     </div>
   </div>
 </footer>
